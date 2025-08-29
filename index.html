@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9fafb; color: #111;
+    }
+    header {
+      background: #2563eb; color: white;
+      padding: 20px; text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2em; }
+    header p { margin: 5px 0 0; }
+    section {
+      padding: 20px; margin: 20px;
+      background: white; border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      margin-top: 0; color: #2563eb;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 5px;
+    }
+    /* Education styling */
+    .education ul { list-style: none; padding: 0; }
+    .education li {
+      margin: 10px 0; padding: 10px;
+      background: #f1f5f9; border-radius: 6px;
+    }
+    .degree { font-weight: bold; }
+    .meta { font-size: 0.9em; color: #555; }
+    /* Timeline for experience */
+    .timeline { position: relative; padding-left: 30px; }
+    .timeline::before {
+      content: ""; position: absolute;
+      left: 10px; top: 0; bottom: 0;
+      width: 2px; background: #2563eb;
+    }
+    .event {
+      margin-bottom: 20px; position: relative;
+    }
+    .event::before {
+      content: ""; position: absolute;
+      left: -1px; top: 5px;
+      width: 12px; height: 12px;
+      border-radius: 50%; background: #2563eb;
+    }
+    .event h3 { margin: 0 0 5px; }
+    .event .where { font-size: 0.9em; color: #555; margin: 0 0 10px; }
+    footer {
+      text-align: center; padding: 15px;
+      background: #f3f4f6; color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Role • City, Country • <a href="mailto:you@example.com" style="color:white;">you@example.com</a></p>
+  </header>
+
+  <section class="education" id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <div class="degree">B.Tech in Computer Science</div>
+        <div class="meta">2021 – 2025 • NIT Example</div>
+      </li>
+      <li>
+        <div class="degree">Intermediate (MPC)</div>
+        <div class="meta">2019 – 2021 • Example Junior College</div>
+      </li>
+      <li>
+        <div class="degree">SSC</div>
+        <div class="meta">2018 – 2019 • Example High School</div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="experience" id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="event">
+        <h3>Frontend Intern</h3>
+        <p class="where">Acme Labs • Jun 2024 – Aug 2024</p>
+        <ul>
+          <li>Built responsive UI components with HTML, CSS, and JS.</li>
+          <li>Collaborated with team to improve performance.</li>
+        </ul>
+      </div>
+      <div class="event">
+        <h3>Web Developer (Freelance)</h3>
+        <p class="where">Self-employed • Jan 2023 – May 2024</p>
+        <ul>
+          <li>Delivered multiple static websites with SEO-friendly markup.</li>
+          <li>Optimized images and code for faster load times.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>HTML, CSS, JavaScript, Git & GitHub</p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Your Name
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
